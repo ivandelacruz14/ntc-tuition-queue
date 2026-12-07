@@ -1,0 +1,6 @@
+.step{display:none;text-align:center;padding:30px 10px}.step.on{display:block}
+.choices{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:20px 0}
+.choices .btn{min-width:150px;padding:22px;font-size:1.3rem}
+#ticket{max-width:340px;margin:0 auto;border:3px dashed var(--navy);border-radius:16px;padding:20px;background:#fff}
+#ticket .num{font-size:4rem;font-weight:800;color:var(--navy)}
+@media print{header,footer,.noprint,#toast{display:none!important}.step{display:none}.step#s-ticket{display:block}body{background:#fff}}

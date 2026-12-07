@@ -1,0 +1,5 @@
+.kpi{font-size:1.8rem;font-weight:800;color:var(--navy)}.kpi small{display:block;font-size:.75rem;font-weight:400;color:#667}
+.chart{position:relative;height:220px;display:flex;align-items:flex-end;gap:3px;padding:10px 0 0;border-bottom:2px solid var(--navy)}
+.chart .bar{flex:1;background:var(--navy);border-radius:3px 3px 0 0;transition:height .4s}.chart .bar.hi{background:var(--gold)}
+.chart .target{position:absolute;left:0;right:0;border-top:2px dashed var(--red)}
+.tabs .btn.on{background:var(--gold);color:var(--navy)}
