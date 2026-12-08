@@ -1,10 +1,61 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kiosk | NTC Queue</title>
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="kiosk.css"></head><body data-base="../" ><header class="top"></header><main>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Kiosk | NTC Queue</title>
+<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="kiosk.css">
+  </head>
+  <body data-base="../" >
+    <header class="top">
+      
+    </header>
+    <main>
 <div class="card">
-<section class="step on" id="s-welcome"><h2>Welcome to NTC Tuition Payment</h2><p>Tap start to get your queue ticket.</p><button class="btn gold" id="start">Start</button></section>
-<section class="step" id="s-level"><h2>Select Student Level</h2><div class="choices"><button class="btn" data-level="JHS">JHS</button><button class="btn" data-level="SHS">SHS</button><button class="btn" data-level="College">College</button></div><button class="btn ghost" data-home>Home</button></section>
-<section class="step" id="s-lane"><h2>Select Queue Lane</h2><div class="choices"><button class="btn" data-lane="R">Regular</button><button class="btn gold" data-lane="P">Priority</button></div><button class="btn ghost" id="back">Back</button></section>
-<section class="step" id="s-ticket"><div id="ticket"><div>NTC Tuition Queue</div><div class="num" id="tnum"></div><div id="tinfo"></div><div id="test"></div><small id="tdate"></small></div>
-<div class="row noprint" style="justify-content:center;margin-top:18px"><button class="btn" id="print">Print Ticket</button><button class="btn ghost" data-home>Return Home</button></div></section></div>
+<section class="step on" id="s-welcome">
+  <h2>Welcome to NTC Tuition Payment</h2>
+  <p>Tap start to get your queue ticket.</p>
+  <button class="btn gold" id="start">Start</button>
+</section>
+<section class="step" id="s-level">
+  <h2>Select Student Level</h2>
+  <div class="choices">
+    <button class="btn" data-level="JHS">JHS</button>
+    <button class="btn" data-level="SHS">SHS</button>
+    <button class="btn" data-level="College">College</button>
+  </div>
+  <button class="btn ghost" data-home>Home</button>
+</section>
+<section class="step" id="s-lane">
+  <h2>Select Queue Lane</h2>
+  <div class="choices">
+    <button class="btn" data-lane="R">Regular</button>
+    <button class="btn gold" data-lane="P">Priority</button>
+  </div><button class="btn ghost" id="back">Back</button>
+</section>
+<section class="step" id="s-ticket">
+  <div id="ticket">
+    <div>NTC Tuition Queue</div>
+    <div class="num" id="tnum">
+      
+    </div>
+    <div id="tinfo">
+      
+    </div><div id="test">
+      
+    </div><small id="tdate">
+      
+    </small></div>
+<div class="row noprint" style="justify-content:center;margin-top:18px">
+  <button class="btn" id="print">Print Ticket</button>
+  <button class="btn ghost" data-home>Return Home</button>
+</div>
+</section>
+</div>
 </main><footer>Prototype: tab sync uses BroadcastChannel/localStorage on one browser only, not across devices.</footer>
-<script src="queue.js"></script><script src="main.js"></script><script src="kiosk.js"></script></body></html>
+<script src="queue.js"></script>
+    <script src="main.js"></script>
+    <script src="kiosk.js"></script>
+  </body>
+</html>
