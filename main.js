@@ -4,7 +4,7 @@ function toast(m,bad){let t=$('#toast');if(!t){t=document.createElement('div');t
 function res(r){toast(r.msg,!r.ok);return r}
 const fmt=ts=>new Date(ts).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
 function shell(){const el=$('header.top');if(!el)return;const b=document.body.dataset.base||'';
- const L=[['index.html','Home'],['kiosk.html','Kiosk'],['public-display.html','Display'],['cashier.html','Cashier'],['analytics.html','Analytics']];
+ const L=[['index.html','Home'],['kiosk.html','Kiosk'],['display.html','Display'],['cashier.html','Cashier'],['analytics.html','Analytics']];
  const here=location.pathname.split('/').pop()||'index.html';
  el.innerHTML=`<h1>🎓 NTC Tuition Queue Management System</h1><time id="clock"></time><nav>${L.map(([h,n])=>`<a href="${b}${h}" class="${h.endsWith(here)?'on':''}">${n}</a>`).join('')}<a href="#" id="reset">Reset Demo Data</a></nav>`;
  $('#reset').onclick=e=>{e.preventDefault();if(confirm('Reset all queue data?')){Q.reset();toast('Demo data reset')}};
