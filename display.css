@@ -1,5 +1,52 @@
-body.display{background:var(--navy);color:#fff}body.display h2,body.display h3{color:var(--gold)}
-body.display .card{background:#13315f;color:#fff;box-shadow:none}
-.win{text-align:center}.win .big{font-size:3.6rem;font-weight:800;min-height:1.2em}.win.busy{outline:3px solid var(--gold)}
-.win .pill{background:#0b2447;color:#fff}.win .pill.open{background:#d6f1e2;color:var(--green)}
-body.display ul.list li{border-color:#2a4a80;font-size:1.2rem}
+body.display {
+  background: var(--navy);
+  color: #fff;
+}
+
+body.display h2,
+body.display h3 {
+  color: var(--gold);
+}
+
+body.display .card {
+  background: #13315f;
+  color: #fff;
+  box-shadow: none;
+}
+
+#wins {
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+}
+
+.win {
+  text-align: center;
+}
+
+.win .big {
+  font-size: 3.6rem;
+  font-weight: 800;
+  min-height: 1.2em;
+}
+
+.win.busy {
+  outline: 3px solid var(--gold);
+}
+
+.win .pill {
+  background: #0b2447;
+  color: #fff;
+}
+
+.win .pill.open {
+  background: #d6f1e2;
+  color: var(--green);
+}
+
+body.display ul.list li {
+  border-color: #2a4a80;
+  font-size: 1.2rem;
+}
+
+body.display ul.list .pill {
+  color: var(--navy);
+}
